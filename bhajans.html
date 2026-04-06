@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bhajans</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- SWIPER -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">ॐ जय श्री राम</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="journey.html">Life Journey</a></li>
+            <li><a href="temples.html">Temples</a></li>
+            <li><a href="bhajans.html">Bhajans</a></li>
+            <li><a href="chalisa.html">Chalisa</a></li>
+        </ul>
+    </nav>
+
+    <!-- TITLE -->
+    <h1 style="text-align:center; margin-top:80px; color:gold;">
+        Bhajans & Devotional Songs 🎵
+    </h1>
+
+    <!-- FILTER BUTTONS -->
+    <div class="filters">
+        <button onclick="filterBhajans('all')">All</button>
+        <button onclick="filterBhajans('hanuman')">Hanuman</button>
+        <button onclick="filterBhajans('ram')">Ram</button>
+    </div>
+
+    <!-- SWIPER -->
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper" id="bhajanContainer"></div>
+    </div>
+
+    <!-- ===== 108 NAMES SECTION ===== -->
+
+    <h2 style="text-align:center; color:gold; margin-top:50px;">
+        108 Names of Hanuman 📿
+    </h2>
+
+    <input type="text" id="search" placeholder="Search name..." style="display:block;margin:20px auto;padding:10px;width:300px;">
+
+    <div class="names-grid" id="namesContainer"></div>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Bhajans -->
+    <script src="data/bhajans.js"></script>
+    <script src="js/bhajans.js"></script>
+
+    <!-- 108 Names -->
+    <script src="data/108names.js"></script>
+    <script src="js/names.js"></script>
+
+</body>
+
+</html>

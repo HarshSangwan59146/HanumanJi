@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Jai Shri Ram</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Cinzel&family=Poppins&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- PARTICLES -->
+    <canvas id="particles"></canvas>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">ॐ जय श्री राम</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li id="journey-link">
+                <a href="#" onclick="handleJourney()">
+        Life Journey <span id="lockIcon">🔒</span>
+      </a>
+            </li>
+
+            <li><a href="temples.html">Temples</a></li>
+            <li><a href="bhajans.html">Bhajans</a></li>
+            <li><a href="chalisa.html">Chalisa</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+
+            <div class="om-symbol">ॐ</div>
+
+            <h1>जय हनुमान</h1>
+            <h2>Jai Hanuman</h2>
+
+            <div class="hero-buttons">
+                <button onclick="handleJourney()">Explore Life Journey</button>
+                <a href="chalisa.html"><button>Listen Chalisa</button></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CARDS -->
+    <section class="intro">
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">Who is Hanuman?</div>
+                <div class="card-back">हनुमानः भक्तः रामस्य</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">Who is Ram?</div>
+                <div class="card-back">रामः धर्मस्य स्वरूपः</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">Their Bond</div>
+                <div class="card-back">भक्ति और शक्ति का संगम</div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SHLOKA -->
+    <section class="shloka">
+        <h2>Daily Shloka</h2>
+        <p id="shloka-text"></p>
+    </section>
+
+    <!-- 🔥 108 NAMES SECTION (ADDED) -->
+    <section>
+        <h2 style="text-align:center; color:gold;">
+            108 Names of Hanuman 📿
+        </h2>
+
+        <input type="text" id="search" placeholder="Search name..." style="display:block;margin:20px auto;padding:10px;width:300px;">
+
+        <div class="names-grid" id="namesContainer"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Built with Devotion 🙏</p>
+    </footer>
+
+    <!-- SUBSCRIBE MODAL -->
+    <div id="subscribeModal" class="modal">
+        <div class="modal-content">
+
+            <span onclick="closeModal()" style="cursor:pointer; float:right;">&times;</span>
+
+            <h2>Unlock Life Journey 🔐</h2>
+
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+
+            <button onclick="subscribeUser()">Subscribe</button>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+
+    <!-- 🔥 IMPORTANT (ADDED) -->
+    <script src="data/108names.js"></script>
+    <script src="js/names.js"></script>
+
+</body>
+
+</html>

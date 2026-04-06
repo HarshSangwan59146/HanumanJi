@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Life Journey</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">ॐ जय श्री राम</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="journey.html">Life Journey</a></li>
+            <li><a href="temples.html">Temples</a></li>
+            <li><a href="bhajans.html">Bhajans</a></li>
+            <li><a href="chalisa.html">Chalisa</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN LAYOUT -->
+    <section class="journey-container">
+
+        <!-- TIMELINE -->
+        <div class="timeline">
+
+            <div class="timeline-item" onclick="focusLocation(0)">
+                <img src="https://source.unsplash.com/300x200/?mountain,temple" />
+                <h3>Birth — Anjana Hill</h3>
+                <p>Birthplace of Lord Hanuman</p>
+            </div>
+
+            <div class="timeline-item" onclick="focusLocation(1)">
+                <img src="https://source.unsplash.com/300x200/?ayodhya,temple" />
+                <h3>Meets Ram — Ayodhya</h3>
+                <p>Hanuman meets Lord Ram</p>
+            </div>
+
+            <div class="timeline-item" onclick="focusLocation(2)">
+                <img src="https://source.unsplash.com/300x200/?forest,india" />
+                <h3>Exile — Chitrakoot</h3>
+                <p>Ram's exile journey</p>
+            </div>
+
+            <div class="timeline-item" onclick="focusLocation(3)">
+                <img src="https://source.unsplash.com/300x200/?river,temple" />
+                <h3>Sita Abduction — Panchavati</h3>
+                <p>Where Sita was abducted</p>
+            </div>
+
+            <div class="timeline-item" onclick="focusLocation(4)">
+                <img src="https://source.unsplash.com/300x200/?hampi,ruins" />
+                <h3>Alliance — Kishkindha</h3>
+                <p>Alliance with Sugreev</p>
+            </div>
+
+            <div class="timeline-item" onclick="focusLocation(5)">
+                <img src="https://source.unsplash.com/300x200/?rameshwaram,sea" />
+                <h3>Rama Setu — Rameshwaram</h3>
+                <p>Bridge to Lanka built here</p>
+            </div>
+
+            <div class="timeline-item" onclick="focusLocation(6)">
+                <img src="https://source.unsplash.com/300x200/?sri-lanka,temple" />
+                <h3>Lanka — Finding Sita</h3>
+                <p>Hanuman finds Sita in Lanka</p>
+            </div>
+
+        </div>
+
+        <!-- MAP -->
+        <div id="map"></div>
+
+    </section>
+
+    <!-- LEAFLET -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- YOUR JS -->
+    <script src="js/journey.js"></script>
+
+</body>
+
+</html>

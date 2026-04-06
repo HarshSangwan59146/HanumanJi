@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hanuman Temples</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">ॐ जय श्री राम</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="journey.html">Life Journey</a></li>
+            <li><a href="temples.html">Temples</a></li>
+            <li><a href="bhajans.html">Bhajans</a></li>
+            <li><a href="chalisa.html">Chalisa</a></li>
+        </ul>
+    </nav>
+
+    <!-- TITLE -->
+    <h1 style="text-align:center; margin-top:100px; color:gold;">
+        Famous Hanuman Temples 🛕
+    </h1>
+
+    <!-- GRID -->
+    <div class="temple-grid">
+
+        <div class="temple-card">
+            <img src="https://aadikashi.com/wp-content/uploads/2023/12/Sankat-Mochan-Hanuman-Mandir-Main-Gate.jpg.webp">
+            <h3>Sankat Mochan</h3>
+            <p>Varanasi, Uttar Pradesh</p>
+            <a href="https://maps.google.com?q=Varanasi" target="_blank">View Map</a>
+        </div>
+
+        <div class="temple-card">
+            <img src="https://d3k1i85mml78tf.cloudfront.net/Blogs/1678850752744_post_image_2.jpg">
+            <h3>Hanuman Garhi</h3>
+            <p>Ayodhya, Uttar Pradesh</p>
+            <a href="https://maps.google.com?q=Ayodhya" target="_blank">View Map</a>
+        </div>
+
+        <div class="temple-card">
+            <img src="https://goyahills.com/wp-content/uploads/2025/03/hanuman-ji-ki-murti.jpg">
+            <h3>Salasar Balaji</h3>
+            <p>Rajasthan</p>
+            <a href="https://maps.google.com?q=Salasar" target="_blank">View Map</a>
+        </div>
+
+        <div class="temple-card">
+            <img src="https://www.sterlingholidays.com/activities/kurfi/mustsee/bannerimage/kufri-jakhoo-temple.jpg.imgw.1280.1280.jpeg">
+            <h3>Jakhu Temple</h3>
+            <p>Shimla, Himachal Pradesh</p>
+            <a href="https://maps.google.com?q=Shimla" target="_blank">View Map</a>
+        </div>
+
+    </div>
+
+    <!-- MAP -->
+    <div id="templeMap"></div>
+
+    <!-- JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <script>
+        const map = L.map('templeMap').setView([20.5937, 78.9629], 5);
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap'
+        }).addTo(map);
+
+        const temples = [
+            [25.2677, 82.9913, "Sankat Mochan"],
+            [26.7990, 82.2040, "Hanuman Garhi"],
+            [27.8000, 74.4667, "Salasar Balaji"],
+            [31.1048, 77.1734, "Jakhu Temple"]
+        ];
+
+        temples.forEach(t => {
+            L.marker([t[0], t[1]])
+                .addTo(map)
+                .bindPopup(`<b>${t[2]}</b>`);
+        });
+    </script>
+
+</body>
+
+</html>

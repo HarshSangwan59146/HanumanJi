@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Chalisa</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">ॐ जय श्री राम</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="journey.html">Life Journey</a></li>
+            <li><a href="temples.html">Temples</a></li>
+            <li><a href="bhajans.html">Bhajans</a></li>
+            <li><a href="chalisa.html">Chalisa</a></li>
+        </ul>
+    </nav>
+
+    <!-- TITLE -->
+    <h1 style="text-align:center; margin-top:90px; color:gold;">
+        Hanuman Chalisa & Ashtak 📜
+    </h1>
+
+    <!-- TOGGLE -->
+    <div class="toggle-buttons" style="text-align:center; margin:20px;">
+        <button id="chalisaBtn" class="active" onclick="showChalisa()">🙏 Chalisa</button>
+        <button id="ashtakBtn" onclick="showAshtak()">🌟 Ashtak</button>
+    </div>
+
+    <!-- 🔥 CHALISA SECTION -->
+    <div id="chalisaSection" class="chalisa-container">
+
+        <!-- AUDIO -->
+        <audio id="audio" src="audio/hanuman-chalisa.mp3"></audio>
+
+        <!-- CONTROLS -->
+        <div class="audio-controls">
+            <button onclick="playAudio()">▶ Play</button>
+            <button onclick="pauseAudio()">⏸ Pause</button>
+        </div>
+
+        <!-- TEXT -->
+        <div id="chalisaText">
+
+            <p>श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि।<br>Shri Guru Charan Saroj Raj, Nij Man Mukur Sudhari</p>
+            <p>बरनउँ रघुबर बिमल जसु जो दायकु फल चारि॥<br>Baranau Raghuvar Bimal Jasu, Jo Dayaku Phal Chari</p>
+            <p>बुद्धिहीन तनु जानिके सुमिरौं पवन-कुमार।<br>Buddhiheen Tanu Janike, Sumirau Pavan Kumar</p>
+            <p>बल बुद्धि विद्या देहु मोहिं हरहु कलेश विकार॥<br>Bal Buddhi Vidya Dehu Mohi, Harahu Kalesh Vikaar</p>
+
+            <p>जय हनुमान ज्ञान गुन सागर।<br>Jai Hanuman Gyan Gun Sagar</p>
+            <p>जय कपीस तिहुँ लोक उजागर॥<br>Jai Kapis Tihun Lok Ujagar</p>
+            <p>राम दूत अतुलित बल धामा।<br>Ram Doot Atulit Bal Dhama</p>
+            <p>अंजनि पुत्र पवनसुत नामा॥<br>Anjani Putra Pavan Sut Nama</p>
+
+            <p>महाबीर बिक्रम बजरंगी।<br>Mahaveer Bikram Bajrangi</p>
+            <p>कुमति निवार सुमति के संगी॥<br>Kumati Nivar Sumati Ke Sangi</p>
+            <p>कंचन बरन बिराज सुबेसा।<br>Kanchan Baran Biraj Subesa</p>
+            <p>कानन कुंडल कुंचित केसा॥<br>Kanan Kundal Kunchit Kesa</p>
+
+            <p>हाथ वज्र औ ध्वजा विराजे।<br>Haath Vajra Aur Dhwaja Biraje</p>
+            <p>काँधे मूँज जनेऊ साजे॥<br>Kandhe Moonj Janeu Saaje</p>
+            <p>शंकर सुवन केसरी नंदन।<br>Shankar Suvan Kesari Nandan</p>
+            <p>तेज प्रताप महा जग वंदन॥<br>Tej Pratap Maha Jag Vandan</p>
+
+            <p>विद्यावान गुनी अति चातुर।<br>Vidyavaan Guni Ati Chatur</p>
+            <p>राम काज करिबे को आतुर॥<br>Ram Kaaj Karibe Ko Aatur</p>
+            <p>प्रभु चरित्र सुनिबे को रसिया।<br>Prabhu Charitra Sunibe Ko Rasiya</p>
+            <p>राम लखन सीता मन बसिया॥<br>Ram Lakhan Sita Man Basiya</p>
+
+            <p>सूक्ष्म रूप धरि सियहिं दिखावा।<br>Sookshma Roop Dhari Siyahi Dikhava</p>
+            <p>विकट रूप धरि लंक जरावा॥<br>Vikat Roop Dhari Lanka Jarava</p>
+            <p>भीम रूप धरि असुर संहारे।<br>Bheem Roop Dhari Asur Sanhare</p>
+            <p>रामचंद्र के काज सवारे॥<br>Ramchandra Ke Kaaj Sanvare</p>
+
+        </div>
+
+    </div>
+
+    <!-- 🔥 ASHTAK SECTION -->
+    <div id="ashtakSection" class="chalisa-container" style="display:none;">
+
+        <div id="ashtakText">
+
+            <p>बाल समय रवि भक्ष लियो तब।<br>Baal Samay Ravi Bhaksh Liyo Tab</p>
+            <p>तीनहुं लोक भयो अंधियारो॥<br>Teenahu Lok Bhayo Andhiyaro</p>
+            <p>ताहि सों त्रास भयो जग को।<br>Taahi So Traas Bhayo Jag Ko</p>
+            <p>यह संकट काहु सों जात न टारो॥<br>Yah Sankat Kahu So Jaat Na Taaro</p>
+
+            <p>देवन आनि करी बिनती तब।<br>Devan Aani Kari Binti Tab</p>
+            <p>छाड़ी दियो रवि कष्ट निवारो॥<br>Chhadi Diyo Ravi Kasht Nivaro</p>
+            <p>को नहि जानत है जग में कपि।<br>Ko Nahi Janat Hai Jag Mein Kapi</p>
+            <p>संकटमोचन नाम तिहारो॥<br>Sankat Mochan Naam Tiharo</p>
+
+            <p>लंका जारि असुर संहारे।<br>Lanka Jaari Asur Sanhare</p>
+            <p>सियारामजी के काज सवारे॥<br>Siyaram Ji Ke Kaaj Sanvare</p>
+
+        </div>
+
+    </div>
+
+    <!-- JS -->
+    <script src="js/chalisa.js"></script>
+
+</body>
+
+</html>
